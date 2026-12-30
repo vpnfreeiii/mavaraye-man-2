@@ -197,9 +197,9 @@ fun SettingsScreen(
             ) {
                 Text(
                     text = if (isFa) {
-                        "فونت برنامه ماورای من"
+                        "فونت برنامه ماورای من ۲"
                     } else {
-                        "Mavaraye Man app font"
+                        "Mavaraye Man 2 app font"
                     },
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
@@ -355,7 +355,7 @@ fun SettingsScreen(
                 ChannelLogo(size = 58.dp)
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    text = if (isFa) "ماورای من" else "Mavaraye Man",
+                    text = if (isFa) "ماورای من ۲" else "Mavaraye Man 2",
                     style = MaterialTheme.typography.labelLarge,
                     fontWeight = FontWeight.Bold,
                     color = LocalCosmicPalette.current.primary

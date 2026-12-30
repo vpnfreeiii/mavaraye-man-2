@@ -2524,7 +2524,7 @@ private fun formatNatalExport(
 
     return buildString {
         if (isFa) {
-            appendLine("✧ ماورای من | شناسنامه زایچه نجومی ✧")
+            appendLine("✧ ماورای من ۲ | شناسنامه زایچه نجومی ✧")
             appendLine(
                 "تاریخ و ساعت: ${res.localDateTimeStr}"
             )
@@ -2588,7 +2588,7 @@ private fun formatNatalExport(
                     }
             }
         } else {
-            appendLine("✧ Mavaraye Man | Natal Chart Report ✧")
+            appendLine("✧ Mavaraye Man 2 | Natal Chart Report ✧")
             appendLine(
                 "Date & Time: ${res.localDateTimeStr}"
             )

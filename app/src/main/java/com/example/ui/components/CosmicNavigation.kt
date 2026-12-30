@@ -129,7 +129,7 @@ fun CosmicTopBar(
 
                     Column {
                         Text(
-                            text = if (isPersian) "ماورای من" else "Mavaraye Man",
+                            text = if (isPersian) "ماورای من ۲" else "Mavaraye Man 2",
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onSurface,
                             fontWeight = FontWeight.Bold,
@@ -541,7 +541,7 @@ fun CosmicNavigationDrawerContent(
                     Spacer(modifier = Modifier.height(12.dp))
 
                     Text(
-                        text = if (isPersian) "ماورای من" else "Mavaraye Man",
+                        text = if (isPersian) "ماورای من ۲" else "Mavaraye Man 2",
                         style = MaterialTheme.typography.titleLarge,
                         fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onSurface,
@@ -643,7 +643,7 @@ fun CosmicNavigationDrawerContent(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = if (isPersian) "نسخه ۱.۰ • ماورای من" else "Version 1.0 • Mavaraye Man",
+                    text = if (isPersian) "نسخه ۱.۰ • ماورای من ۲" else "Version 1.0 • Mavaraye Man 2",
                     style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
                     fontSize = 11.sp
