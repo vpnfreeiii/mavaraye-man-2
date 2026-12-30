@@ -1,0 +1,8 @@
+{
+  "name": "Mavaraye Man 2",
+  "description": "Esoteric Abjad calculator, cosmic astrology \u0026 numerology engine, planetary hours, and name energy analysis in Persian and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
