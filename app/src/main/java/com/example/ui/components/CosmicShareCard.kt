@@ -131,7 +131,7 @@ fun CosmicShareCard(
                     )
                     Spacer(modifier = Modifier.width(6.dp))
                     Text(
-                        text = if (isPersian) "ماورای من" else "Mavaraye Man",
+                        text = if (isPersian) "ماورای من ۲" else "Mavaraye Man 2",
                         style = MaterialTheme.typography.labelLarge,
                         fontWeight = FontWeight.Bold,
                         color = palette.primary
@@ -322,9 +322,9 @@ fun CosmicShareCard(
 
         Text(
             text = if (isPersian) {
-                "شناسنامه کیهانی از «ماورای من»"
+                "شناسنامه کیهانی از «ماورای من ۲»"
             } else {
-                "Cosmic profile by Mavaraye Man"
+                "Cosmic profile by Mavaraye Man 2"
             },
             style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -366,7 +366,7 @@ fun CosmicShareCard(
                 text = if (isPersian) "اشتراک‌گذاری" else "Share Card",
                 onClick = {
                     val text = formatProfileForExport(result, isPersian)
-                    shareText(context, text, if (isPersian) "شناسنامه ماورای من" else "Mavaraye Man Profile")
+                    shareText(context, text, if (isPersian) "شناسنامه ماورای من ۲" else "Mavaraye Man 2 Profile")
                 },
                 modifier = Modifier
                     .weight(1f)
@@ -498,7 +498,7 @@ private fun CosmicDetailItem(label: String, value: String, modifier: Modifier = 
 private fun formatProfileForExport(res: AbjadCalculationResult, isPersian: Boolean): String {
     return buildString {
         if (isPersian) {
-            appendLine("✧ ماورای من | شناسنامه ارتعاش و طالع کیهانی ✧")
+            appendLine("✧ ماورای من ۲ | شناسنامه ارتعاش و طالع کیهانی ✧")
             appendLine("نام: ${res.inputName}")
             if (!res.motherName.isNullOrBlank()) {
                 appendLine("نام مادر: ${res.motherName}")
@@ -530,7 +530,7 @@ private fun formatProfileForExport(res: AbjadCalculationResult, isPersian: Boole
                 appendLine(mStatus)
             }
         } else {
-            appendLine("✧ Mavaraye Man | Cosmic Astrological Profile ✧")
+            appendLine("✧ Mavaraye Man 2 | Cosmic Astrological Profile ✧")
             appendLine("Name: ${res.inputName}")
             if (!res.motherName.isNullOrBlank()) {
                 appendLine("Mother's Name: ${res.motherName}")

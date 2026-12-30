@@ -52,9 +52,9 @@ fun ShareChip(
                 .clickable {
                     val branded = shareText.trimEnd() +
                         if (isFa) {
-                            "\n\n✦ ماورای من ✦"
+                            "\n\n✦ ماورای من ۲ ✦"
                         } else {
-                            "\n\n✦ Mavaraye Man ✦"
+                            "\n\n✦ Mavaraye Man 2 ✦"
                         }
                     val intent = Intent(Intent.ACTION_SEND).apply {
                         type = "text/plain"

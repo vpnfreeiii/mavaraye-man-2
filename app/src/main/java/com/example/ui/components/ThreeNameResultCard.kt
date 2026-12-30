@@ -417,7 +417,7 @@ fun buildThreeNameReport(
 
     return buildString {
         if (isPersian) {
-            appendLine("✧ ماورای من | گزارش ابجد و طالع سنتی ✧")
+            appendLine("✧ ماورای من ۲ | گزارش ابجد و طالع سنتی ✧")
             appendLine(
                 "نام شخص: ${result.inputName} | ابجد کبیر: ${result.kabirSum} | ابجد صغیر: ${result.saghirSum} | ${
                     statusLabel(result.personNameEnergy, true)
@@ -459,7 +459,7 @@ fun buildThreeNameReport(
                 appendLine(TraditionalZodiac.methodNote(true))
             }
         } else {
-            appendLine("✧ Mavaraye Man | Abjad & Traditional Zodiac Report ✧")
+            appendLine("✧ Mavaraye Man 2 | Abjad & Traditional Zodiac Report ✧")
             appendLine(
                 "Person: ${result.inputName} | Kabir: ${result.kabirSum} | Saghir: ${result.saghirSum} | ${
                     statusLabel(result.personNameEnergy, false)
